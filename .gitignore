@@ -1,0 +1,15 @@
+# Compiled files
+*.o
+*.out
+*.exe
+stack/stack
+
+# macOS files
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+
+# Build directories
+build/
