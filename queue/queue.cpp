@@ -7,17 +7,17 @@ class Queue {
 private:
     static const int CAPACITY = 100;
 
-    int arr[CAPACITY];
-    int front;
-    int rear;
-    int count;
+    int arr[CAPACITY]; // stores the elements (Capacity is fixed at 100) 
+    int front; // index of the first element
+    int rear; // index of the last element
+    int count; // number of elements currently stored in the queue
 
 public:
 
     // Constructor
     Queue() {
         front = 0;
-        rear = -1;
+        rear = -1; // so that when the first element is inserted, the rear moves to index 0
         count = 0;
     }
 
@@ -27,7 +27,7 @@ public:
             throw overflow_error("Queue is full");
         }
 
-        rear = (rear + 1) % CAPACITY;
+        rear = (rear + 1) % CAPACITY; // The % operator returns the remainder after division. It allows us to return to the beginning of the array when we reach the end.
         arr[rear] = value;
         count++;
     }
