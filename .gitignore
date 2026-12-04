@@ -13,3 +13,4 @@ stack/stack
 
 # Build directories
 build/
+queue/queue

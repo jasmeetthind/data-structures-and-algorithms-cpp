@@ -12,7 +12,7 @@ private:
 public:
     // Constructor
     Stack() {
-        top = -1;
+        top = -1; // initially no elements in the stack
     }
 
     // Add an element
