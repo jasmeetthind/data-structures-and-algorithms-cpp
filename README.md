@@ -7,7 +7,7 @@ A collection of data structures and algorithms implemented from scratch in C++ t
 - [x] Stack
 - [x] Queue
 - [x] Singly Linked List
-- [ ] Doubly Linked List
+- [x] Doubly Linked List
 - [ ] Circular Queue
 - [ ] Dynamic Array
 - [ ] Hash Table
