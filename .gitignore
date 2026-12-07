@@ -16,3 +16,4 @@ build/
 queue/queue
 singly-linked-list/linked_list
 doubly-linked-list/doubly_linked_list
+linked-list-queue/linked_list_queue
