@@ -20,7 +20,7 @@ A collection of data structures and algorithms implemented from scratch in C++ t
 
 - [x] Linear Search
 - [x] Binary Search
-- [ ] Bubble Sort
+- [x] Bubble Sort
 - [ ] Selection Sort
 - [ ] Insertion Sort
 - [ ] Merge Sort
