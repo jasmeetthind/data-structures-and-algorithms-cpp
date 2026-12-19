@@ -24,7 +24,7 @@ A collection of data structures and algorithms implemented from scratch in C++ t
 - [x] Selection Sort
 - [x] Insertion Sort
 - [x] Merge Sort
-- [ ] Quick Sort
+- [x] Quick Sort
 - [ ] Breadth-First Search
 - [ ] Depth-First Search
 
