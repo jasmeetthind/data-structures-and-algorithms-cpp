@@ -10,7 +10,7 @@ A collection of data structures and algorithms implemented from scratch in C++ t
 - [x] Doubly Linked List
 - [x] Circular Queue
 - [x] Dynamic Array
-- [ ] Hash Table
+- [x] Hash Table
 - [ ] Binary Search Tree
 - [ ] Min Heap
 - [ ] Max Heap
