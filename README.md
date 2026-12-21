@@ -11,7 +11,7 @@ A collection of data structures and algorithms implemented from scratch in C++ t
 - [x] Circular Queue
 - [x] Dynamic Array
 - [x] Hash Table
-- [ ] Binary Search Tree
+- [x] Binary Search Tree
 - [ ] Min Heap
 - [ ] Max Heap
 - [ ] Graph
