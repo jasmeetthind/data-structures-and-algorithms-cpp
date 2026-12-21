@@ -26,3 +26,4 @@ insertion-sort/insertion_sort
 merge-sort/merge_sort
 quick-sort/quick_sort
 hash-table/hash_table
+binary-search-tree/binary_search_tree
