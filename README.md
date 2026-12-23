@@ -12,7 +12,7 @@ A collection of data structures and algorithms implemented from scratch in C++ t
 - [x] Dynamic Array
 - [x] Hash Table
 - [x] Binary Search Tree
-- [ ] Min Heap
+- [x] Min Heap
 - [ ] Max Heap
 - [ ] Graph
 
