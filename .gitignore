@@ -28,3 +28,4 @@ quick-sort/quick_sort
 hash-table/hash_table
 binary-search-tree/binary_search_tree
 min-heap/min_heap
+max-heap/max_heap
